@@ -1,2 +1,3 @@
-.env
 mychatbot
+config.bat
+node_modules
